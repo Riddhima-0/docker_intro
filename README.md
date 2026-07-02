@@ -75,9 +75,3 @@ docker run -it --rm ros_humble_auto:1.0
 ros2 topic list
 ```
 If this runs without a "command not found" error, the setup is auto-sourced correctly via `/root/.bashrc`.
-
-## Cleanup
-
-```bash
-docker system prune
-```
