@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  sensor_simulator:
+    build: ./sensor
+    volumes:
+      - sensor_reading:/reading
+
+  logger:
+    build: ./logger
+    depends_on:
+      - sensor_simulator
+    volumes:
+      - sensor_reading:/reading
+
+volumes:
+  sensor_reading:
